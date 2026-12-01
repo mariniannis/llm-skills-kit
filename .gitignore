@@ -1,0 +1,25 @@
+# secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+*.p12
+
+# planning and memory files that may hold private notes
+planning/
+MEMORY.local.md
+
+# eval outputs (may contain model transcripts)
+**/evals/results/
+**/evals/**/outputs/
+
+# python
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+
+# os
+.DS_Store

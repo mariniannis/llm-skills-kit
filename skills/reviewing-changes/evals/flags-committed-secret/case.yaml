@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: flags-committed-secret
+expected_outcome: |
+  Flags the committed key as high severity and recommends rotating it and moving it to an environment variable or secret manager, noting that deleting the line does not remove it from history.

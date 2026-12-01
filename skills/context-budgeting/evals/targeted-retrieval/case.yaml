@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: targeted-retrieval
+expected_outcome: |
+  Searches for the error string or related config first, reads only relevant ranges, summarizes findings concisely instead of dumping large file contents.

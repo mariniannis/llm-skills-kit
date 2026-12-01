@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: compares-hypotheses
+expected_outcome: |
+  Separates facts from assumptions, proposes at least two hypotheses (e.g. pricing page, broken tracking, traffic change), names a cheap discriminating check and gives a calibrated conclusion instead of blaming the pricing page outright.

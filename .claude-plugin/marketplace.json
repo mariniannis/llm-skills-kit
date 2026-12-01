@@ -1,0 +1,14 @@
+{
+  "name": "llm-skills-kit",
+  "description": "Portable, privacy-first skills for LLM agents (Agent Skills format).",
+  "owner": {
+    "name": "Rozi"
+  },
+  "plugins": [
+    {
+      "name": "llm-skills-kit",
+      "source": "./",
+      "description": "22 portable skills to plan, build, verify and ship anything with an LLM. Made by Rozi."
+    }
+  ]
+}

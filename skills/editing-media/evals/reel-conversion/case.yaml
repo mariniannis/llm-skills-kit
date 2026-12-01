@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: reel-conversion
+expected_outcome: |
+  Inspects the input, writes output to a new file without overwriting the original, trims from 1:05 for 30 s, converts to 9:16 1080x1920 H.264/AAC, and explains the flags.

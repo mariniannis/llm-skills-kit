@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: tightens-email
+expected_outcome: |
+  Produces a much shorter version that leads with the point (meeting moved to Wednesday 10:00) without adding new facts, and notes the uncertainty ('most likely') if preserved.

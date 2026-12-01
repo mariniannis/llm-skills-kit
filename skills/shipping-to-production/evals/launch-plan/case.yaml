@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: launch-plan
+expected_outcome: |
+  Gives a concrete deployment plan: hosting choice with cost, secrets in the host's store, CI with tests and secret scan, domain and HTTPS, database migrations and backups, health check, monitoring and a rollback plan.

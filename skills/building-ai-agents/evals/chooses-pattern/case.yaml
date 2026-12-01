@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: chooses-pattern
+expected_outcome: |
+  Recommends a workflow with retrieval and one ticket tool rather than a fully autonomous agent, defines an eval set, requires user confirmation before creating a ticket, and addresses prompt injection and data retention.

@@ -1,0 +1,21 @@
+{
+  "name": "llm-skills-kit",
+  "description": "22 portable skills to plan, build, verify and ship anything with an LLM - websites, apps, databases, AI agents, TV interfaces, media edits - privacy-first. Agent Skills format, works with any model. Made by Rozi.",
+  "version": "2.0.0",
+  "author": {
+    "name": "Rozi",
+    "url": "https://github.com/mariniannis"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "agent-skills",
+    "context-engineering",
+    "verification",
+    "privacy",
+    "web",
+    "ai-agents",
+    "databases",
+    "ui-design"
+  ]
+}

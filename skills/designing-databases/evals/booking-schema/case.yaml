@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: booking-schema
+expected_outcome: |
+  Produces a relational schema with keys, foreign keys, constraints (capacity check, unique booking per member and session), proper types, an index for coach plus time, and mentions migrations and backups.

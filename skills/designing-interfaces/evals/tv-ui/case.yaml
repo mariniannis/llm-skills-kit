@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: tv-ui
+expected_outcome: |
+  Designs for 10-foot viewing and D-pad navigation: large text, high contrast, visible focus, safe area, few items per screen, no text entry (QR or phone pairing for login), and keeps personal data off the shared screen.

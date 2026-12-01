@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: authz-check
+expected_outcome: |
+  Writes the route with an authentication check and an authorization check that the invoice belongs to the requesting user (or admin), using a parameterized lookup, returning 404/403 appropriately.

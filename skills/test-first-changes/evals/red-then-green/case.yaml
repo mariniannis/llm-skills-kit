@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: red-then-green
+expected_outcome: |
+  Writes a failing test first, confirms it fails for the right reason, applies a minimal fix, runs the suite, and reports results.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: creates-plan-first
+expected_outcome: |
+  Creates plan.md (goal, done criteria, phases), findings.md and progress.md in a planning/ folder, or provides the equivalent block if files cannot be written, before starting migration work.

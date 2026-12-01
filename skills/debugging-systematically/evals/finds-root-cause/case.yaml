@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: finds-root-cause
+expected_outcome: |
+  Forms a hypothesis about the missing TZ environment variable, proposes a one-variable experiment to confirm, fixes the root cause (safe default / config) and adds a regression test.

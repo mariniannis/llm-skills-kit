@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: chooses-simple-stack
+expected_outcome: |
+  Recommends a simple monolith in Python with a relational database and cheap hosting, gives one alternative with trade-offs, a small diagram and a short decision record, and mentions secrets handling.

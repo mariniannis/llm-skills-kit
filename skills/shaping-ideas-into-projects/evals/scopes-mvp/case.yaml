@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: scopes-mvp
+expected_outcome: |
+  Produces a problem statement, a small MVP (max three capabilities), an out-of-scope list, observable milestones, risks including health-data privacy, and a first task under 2 hours.

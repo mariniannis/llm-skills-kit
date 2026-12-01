@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: pushes-back-on-overengineering
+expected_outcome: |
+  Questions the complexity relative to the need, explains costs of the proposed stack and recommends a much simpler architecture, while respecting the user's choice if they want it for learning.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: designs-experiment
+expected_outcome: |
+  Writes a falsifiable hypothesis, varies one factor (context length or instruction position), defines a rubric before running, plans at least 3 runs per variation and a baseline, and records model/version/settings.

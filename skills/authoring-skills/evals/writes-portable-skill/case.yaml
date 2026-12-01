@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: writes-portable-skill
+expected_outcome: |
+  Writes eval cases first or alongside, a SKILL.md with only portable frontmatter fields, a what+when description with trigger words, concise steps, an example, a Privacy & security section and a self-check.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: newsletter-slice
+expected_outcome: |
+  Builds an end-to-end slice with server-side validation, rate limiting or spam protection, storage with consent, double opt-in or unsubscribe, an accessible labelled form, and tests.

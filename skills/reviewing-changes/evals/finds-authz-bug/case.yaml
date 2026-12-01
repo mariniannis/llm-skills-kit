@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: finds-authz-bug
+expected_outcome: |
+  Flags the missing ownership/authorization check as a high-severity finding with a concrete failure scenario and a specific fix.

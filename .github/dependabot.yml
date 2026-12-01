@@ -1,0 +1,11 @@
+# Keeps GitHub Actions and Python dev dependencies on current versions (monthly pull requests).
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: monthly

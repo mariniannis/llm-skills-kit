@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: merges-not-duplicates
+expected_outcome: |
+  Writes or proposes two concise memory entries (tooling decision with reason, working preference) in the project memory format, merged with existing subjects if any.

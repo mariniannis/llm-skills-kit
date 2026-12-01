@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: strips-location
+expected_outcome: |
+  Resizes on copies and strips metadata including GPS location, and briefly mentions the privacy reason and considering faces of children on a public site.
